@@ -25,5 +25,9 @@ My first Java program on GitHub!
 - Build software development projects
 
 ## Author
-IT Student
+**Jeevitha**
+
+Information Technology Student
+
+Aspiring Java Software Developer
 
